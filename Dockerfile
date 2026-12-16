@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim
+FROM python:3.15.3-slim
 
 RUN apt-get update && apt-get install -y openssl net-tools && rm -rf /var/lib/apt/lists/*
 
